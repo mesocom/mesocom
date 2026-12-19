@@ -1,6 +1,6 @@
 ### Nick Perlaky
 
-Meteorologist and founder of [FST Dynamics](https://fstdynamics.com) in Chattanooga, TN. I build low-cost,
+Co-Founder & CEO, [FST Dynamics, LLC](https://fstdynamics.com) · meteorologist in Chattanooga, TN. I build low-cost,
 research-grade weather instruments and the software around them: station hardware and firmware, data
 pipelines, forecast graphics and 3D visualization.
 
